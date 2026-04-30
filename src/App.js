@@ -16,7 +16,7 @@ function App() {
   const [users, setUsers] = useState([]);
  
   const userCollection = collection(db, "users");
-
+ 
   // GET USERS
   const fetchUsers = async () => {
     const data = await getDocs(userCollection);
